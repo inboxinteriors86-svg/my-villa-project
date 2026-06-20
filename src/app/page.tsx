@@ -42,15 +42,15 @@ export default function Home() {
   };
 
   const galleryData: any = {
-    "Living Room": ["/gallery/living/lr-1.jpeg", "/gallery/living/lr-2.jpeg", "/gallery/living/lr-3.jpeg", "/gallery/living/lr-4.jpeg", "/gallery/living/lr-5.png"],
-    "Kitchen": ["/gallery/kitchen/kt1.jpeg", "/gallery/kitchen/kt2.jpeg", "/gallery/kitchen/kt3.jpeg", "/gallery/kitchen/kt4.jpeg", "/gallery/kitchen/kt5.jpeg"],
-    "Dining Area": ["/gallery/dining/d1.jpeg", "/gallery/dining/d2.jpeg", "/gallery/dining/d3.jpeg", "/gallery/dining/d4.jpeg", "/gallery/dining/d5.jpeg"],
-    "Master Bedroom": ["/gallery/bedroom/mb1.jpeg", "/gallery/bedroom/mb2.jpeg", "/gallery/bedroom/mb3.jpeg", "/gallery/bedroom/mb4.jpeg", "/gallery/bedroom/mb5.jpeg"],
-    "Walk-in Closet": ["/gallery/closet/c1.jpeg", "/gallery/closet/c2.jpeg", "/gallery/closet/c3.jpeg", "/gallery/closet/c4.jpeg", "/gallery/closet/c5.jpeg"],
-    "Bathroom": ["/gallery/bathroom/b1.jpeg", "/gallery/bathroom/b2.jpeg", "/gallery/bathroom/b3.jpeg", "/gallery/bathroom/b4.jpeg", "/gallery/bathroom/b5.jpeg"],
-    "Outdoor Area": ["/gallery/outdoor/o1.jpeg", "/gallery/outdoor/o2.jpeg", "/gallery/outdoor/o3.jpeg", "/gallery/outdoor/o4.jpeg", "/gallery/outdoor/o5.jpeg"],
+    "Living Room": ["/Gallery/living/lr-1.jpeg", "/Gallery/living/lr-2.jpeg", "/Gallery/living/lr-3.jpeg", "/Gallery/living/lr-4.jpeg", "/Gallery/living/lr-5.png"],
+    "Kitchen": ["/Gallery/kitchen/kt1.jpeg", "/Gallery/kitchen/kt2.jpeg", "/Gallery/kitchen/kt3.jpeg", "/Gallery/kitchen/kt4.jpeg", "/Gallery/kitchen/kt5.jpeg"],
+    "Dining Area": ["/Gallery/dining/d1.jpeg", "/Gallery/dining/d2.jpeg", "/Gallery/dining/d3.jpeg", "/Gallery/dining/d4.jpeg", "/Gallery/dining/d5.jpeg"],
+    "Master Bedroom": ["/Gallery/bedroom/mb1.jpeg", "/Gallery/bedroom/mb2.jpeg", "/Gallery/bedroom/mb3.jpeg", "/Gallery/bedroom/mb4.jpeg", "/Gallery/bedroom/mb5.jpeg"],
+    "Walk-in Closet": ["/Gallery/closet/c1.jpeg", "/Gallery/closet/c2.jpeg", "/Gallery/closet/c3.jpeg", "/Gallery/closet/c4.jpeg", "/Gallery/closet/c5.jpeg"],
+    "Bathroom": ["/Gallery/bathroom/b1.jpeg", "/Gallery/bathroom/b2.jpeg", "/Gallery/bathroom/b3.jpeg", "/Gallery/bathroom/b4.jpeg", "/Gallery/bathroom/b5.jpeg"],
+    "Outdoor Area": ["/Gallery/outdoor/o1.jpeg", "/Gallery/outdoor/o2.jpeg", "/Gallery/outdoor/o3.jpeg", "/Gallery/outdoor/o4.jpeg", "/Gallery/outdoor/o5.jpeg"],
   };
-
+  
   return (
     <main className="transition-colors duration-1000 min-h-screen" style={{ backgroundColor: bgColor }}>
       
